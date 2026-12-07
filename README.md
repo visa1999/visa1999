@@ -26,6 +26,12 @@ I build practical tools that automate manual work and make data easier to use. M
 | **[Teleprompt](https://github.com/visa1999/teleprompt)** | `Creator Tools` | Writes and scrolls scripts for rehearsals, presentations, and recordings. [Live demo](https://visa1999.github.io/teleprompt/?demo=1) | HTML · JavaScript |
 | **[Advanced To-Do App](https://github.com/visa1999/web_project)** | `Productivity` | Organizes and tracks tasks in the browser. | HTML · CSS · JavaScript |
 
+## Talent Lens
+
+**[Open the interactive demo](https://visa1999.github.io/talent-lens-demo/)** · Explore work themes and evidence across three fictional profiles. This preview contains no original application code.
+
+**Source-code and licensing inquiries:** [Contact Visar on LinkedIn](https://www.linkedin.com/in/visarabdullahu/).
+
 ## Areas of focus
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/focus-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/focus-light.svg"><img width="900" alt="Python: data wrangling and analysis. SQL: queries and databases. Data quality: checks and validation. Reporting: metrics and dashboards." src="assets/focus-light.svg"></picture>
