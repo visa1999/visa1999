@@ -14,15 +14,18 @@ I build practical tools that automate manual work and make data easier to use. M
   <a href="https://github.com/visa1999/web_project"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dual-todo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/dual-todo-light.svg"><img width="31%" alt="Advanced To-Do App, Productivity" src="assets/dual-todo-light.svg"></picture></a>
 </p>
 
-**[InMail & Sourcing Desk](https://github.com/visa1999/inmail-sourcing-desk)** · `AI & Automation`  
-Draft outreach and turn job descriptions into sourcing strategies and Boolean searches. **Stack:** Claude Artifact
-
-**[Teleprompt](https://github.com/visa1999/teleprompt)** · `Creator Tools`  
-Write and scroll scripts for rehearsals, presentations, and recordings in your browser. **Stack:** HTML · JavaScript
-
-**[Advanced To-Do App](https://github.com/visa1999/web_project)** · `Productivity`  
-Organize and track tasks in a lightweight browser app. **Stack:** HTML · CSS · JavaScript
+| Project | Category | What it does | Stack |
+| :--- | :--- | :--- | :--- |
+| **[InMail & Sourcing Desk](https://github.com/visa1999/inmail-sourcing-desk)** | `AI & Automation` | Drafts outreach and turns job descriptions into sourcing strategies and Boolean searches. | Claude Artifact |
+| **[Teleprompt](https://github.com/visa1999/teleprompt)** | `Creator Tools` | Writes and scrolls scripts for rehearsals, presentations, and recordings. | HTML · JavaScript |
+| **[Advanced To-Do App](https://github.com/visa1999/web_project)** | `Productivity` | Organizes and tracks tasks in the browser. | HTML · CSS · JavaScript |
 
 ## Areas of focus
 
-`Python` · `SQL` · `Data quality` · `Reporting`
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/focus-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/focus-light.svg"><img width="900" alt="Python: data wrangling and analysis. SQL: queries and databases. Data quality: checks and validation. Reporting: metrics and dashboards." src="assets/focus-light.svg"></picture>
+
+## Programming languages
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/languages-light.svg"><img width="900" alt="Programming language breakdown across Visar’s public GitHub repositories" src="assets/languages-light.svg"></picture>
+
+Calculated from [GitHub’s language statistics](https://docs.github.com/en/rest/repos/repos#list-repository-languages) for my public, non-forked, non-archived repositories. Refreshed weekly.
