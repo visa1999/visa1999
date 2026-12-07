@@ -6,6 +6,12 @@
 
 I build practical tools that automate manual work and make data easier to use. My background includes SQL Server, database administration, and reporting.
 
+## Featured Data Science project
+
+<a href="https://github.com/visa1999/cloud-storage-usage-analytics"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/featured-storage-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/featured-storage-light.svg"><img width="1080" alt="Featured Data Science project: Cloud Storage Usage Analytics" src="assets/featured-storage-light.svg"></picture></a>
+
+**[Cloud Storage Usage Analytics](https://github.com/visa1999/cloud-storage-usage-analytics)** · A reproducible Python and SQL case study on synthetic storage data. It separates observed usage from growth for the same accounts and includes a dashboard and Tableau-ready exports.
+
 ## Selected projects
 
 <p align="center">
@@ -17,7 +23,7 @@ I build practical tools that automate manual work and make data easier to use. M
 | Project | Category | What it does | Stack |
 | :--- | :--- | :--- | :--- |
 | **[InMail & Sourcing Desk](https://github.com/visa1999/inmail-sourcing-desk)** | `AI & Automation` | Drafts outreach and turns job descriptions into sourcing strategies and Boolean searches. | Claude Artifact |
-| **[Teleprompt](https://github.com/visa1999/teleprompt)** | `Creator Tools` | Writes and scrolls scripts for rehearsals, presentations, and recordings. | HTML · JavaScript |
+| **[Teleprompt](https://github.com/visa1999/teleprompt)** | `Creator Tools` | Writes and scrolls scripts for rehearsals, presentations, and recordings. [Live demo](https://visa1999.github.io/teleprompt/) | HTML · JavaScript |
 | **[Advanced To-Do App](https://github.com/visa1999/web_project)** | `Productivity` | Organizes and tracks tasks in the browser. | HTML · CSS · JavaScript |
 
 ## Areas of focus

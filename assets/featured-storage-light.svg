@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="200" viewBox="0 0 1080 200" role="img">
+<title>Cloud Storage Usage Analytics: Data Science case study</title>
+<defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.2" fill="#dfe8f6"/></pattern></defs>
+<rect x="1" y="1" width="1078" height="198" rx="20" fill="#f8faff" stroke="#cbd7ec" stroke-width="2"/>
+<rect x="719" y="22" width="332" height="156" rx="16" fill="url(#dots)"/>
+<path d="M753 147H1023" stroke="#cbd7ec" stroke-width="1.5" stroke-dasharray="4 6"/>
+<path d="M753 126 804 112 854 126 905 79 955 97 1007 60" stroke="#08766b" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1007" cy="60" r="7" fill="#f8faff" stroke="#08766b" stroke-width="3"/>
+<g font-family="system-ui, Segoe UI, sans-serif">
+<rect x="30" y="25" width="230" height="30" rx="15" fill="#ddf8f0"/>
+<text x="43" y="45" fill="#08766b" font-weight="750" font-size="15" letter-spacing="1">FEATURED · DATA SCIENCE</text>
+<text x="30" y="107" fill="#19233c" font-size="43" font-weight="750" letter-spacing="-1.3">Cloud Storage Usage Analytics</text>
+<text x="32" y="148" fill="#466080" font-size="21">Python · SQL · Synthetic data · Dashboard</text>
+</g></svg>
