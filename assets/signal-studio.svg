@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+<defs>
+ <linearGradient id="base" x2="100%" y2="100%"><stop stop-color="#10182c"/><stop offset=".58" stop-color="#151632"/><stop offset="1" stop-color="#241346"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#6447ec" stop-opacity=".65"/><stop offset="1" stop-color="#261444" stop-opacity="0"/></radialGradient>
+ <linearGradient id="arc" x2="100%" y2="100%"><stop stop-color="#65f5d7"/><stop offset=".55" stop-color="#a58bff"/><stop offset="1" stop-color="#f2a9d6"/></linearGradient>
+ <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#b9adec" opacity=".24"/></pattern>
+ <clipPath id="frame"><rect x="1" y="1" width="1198" height="418" rx="28"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+ <rect width="1200" height="420" fill="url(#base)"/>
+ <ellipse cx="915" cy="195" rx="350" ry="285" fill="url(#halo)"/>
+ <path d="M710 0h490v420H710z" fill="url(#dots)"/>
+ <path d="M708 1v419M745 345h404M745 74h404" stroke="#aaa1e8" stroke-opacity=".2"/>
+ <g transform="translate(950 207)" fill="none">
+  <circle r="126" stroke="#a898f5" stroke-opacity=".25"/>
+  <circle r="99" stroke="#a898f5" stroke-opacity=".32" stroke-dasharray="2 7"/>
+  <circle r="72" stroke="#a898f5" stroke-opacity=".2"/>
+  <ellipse rx="172" ry="54" transform="rotate(-31)" stroke="url(#arc)" stroke-width="2.6"/>
+  <ellipse rx="139" ry="59" transform="rotate(42)" stroke="#aea0ff" stroke-width="1.2" opacity=".62"/>
+  <path d="M-82 28l36-37 32 19L20-33l31 23 40-34" stroke="url(#arc)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <g fill="#ddfff7" stroke="#79e8da" stroke-width="2"><circle cx="-46" cy="-9" r="5"/><circle cx="20" cy="-33" r="5"/><circle cx="91" cy="-44" r="5"/><circle cx="-145" cy="81" r="6"/></g>
+  <circle cx="107" cy="63" r="5" fill="#d5a9ff"/>
+ </g>
+ <g font-family="monospace" font-size="16" letter-spacing="2"><text x="68" y="84" fill="#82edda">VISAR ABDULLAHU / PORTFOLIO</text><text x="752" y="63" fill="#c7bded">FIG. 01</text><text x="752" y="373" fill="#c7bded">DATA / WORKFLOWS / APPS</text></g>
+ <path d="M68 109h67" stroke="#82edda" stroke-width="2.5"/>
+ <g font-family="system-ui, sans-serif" font-weight="750" font-size="65" letter-spacing="-2">
+ <text x="64" y="192" fill="#f7f5ff">Build. Automate.</text><text x="64" y="272" fill="url(#arc)">Analyze.</text>
+ </g>
+ <text x="69" y="347" fill="#c3c7e3" font-family="system-ui, sans-serif" font-size="24">Practical tools for everyday work.</text>
+</g>
+<rect x="1" y="1" width="1198" height="418" rx="28" fill="none" stroke="#7461ad" stroke-width="2"/>
+</svg>
