@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="156" viewBox="0 0 350 156" role="img"><title>Teleprompt, Creator Tools</title>
+<defs><pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.4" fill="#73eed8" opacity=".26"/></pattern></defs>
+<rect x="1" y="1" width="348" height="154" rx="17" fill="#171f37" stroke="#3a496a" stroke-width="2"/>
+<rect x="15" y="15" width="168" height="28" rx="14" fill="#133537"/>
+<text x="25" y="34" fill="#73eed8" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="750" letter-spacing=".7">CREATOR TOOLS</text>
+<rect x="211" y="55" width="117" height="78" rx="13" fill="#133537"/>
+<rect x="211" y="55" width="117" height="78" rx="13" fill="url(#dots)"/>
+<g fill="#171f37" stroke="#73eed8" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><rect x="242" y="67" width="65" height="52" rx="9"/><path d="M253 82h33m-33 12h25m-25 12h19m23-18 7 6-7 6"/></g>
+<text x="16" y="99" fill="#f1f5ff" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="29" font-weight="730" letter-spacing="-.6">Teleprompt</text>
+<text x="311" y="33" fill="#aabbd5" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="650" >02</text>
+</svg>

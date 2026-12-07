@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="156" viewBox="0 0 350 156" role="img"><title>InMail &amp; Sourcing Desk, AI &amp; Automation</title>
+<defs><pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.4" fill="#5630b8" opacity=".26"/></pattern></defs>
+<rect x="1" y="1" width="348" height="154" rx="17" fill="#ffffff" stroke="#cbd7ec" stroke-width="2"/>
+<rect x="15" y="15" width="168" height="28" rx="14" fill="#eee6ff"/>
+<text x="25" y="34" fill="#5630b8" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="750" letter-spacing=".7">AI &amp; AUTOMATION</text>
+<rect x="211" y="55" width="117" height="78" rx="13" fill="#eee6ff"/>
+<rect x="211" y="55" width="117" height="78" rx="13" fill="url(#dots)"/>
+<g fill="#ffffff" stroke="#5630b8" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><rect x="242" y="73" width="64" height="44" rx="8"/><path d="m246 79 28 22 28-22M230 93h-13m16 13h-25m109-30v-16m-8 8h16"/></g>
+<text x="16" y="85" fill="#19233c" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="29" font-weight="730" letter-spacing="-.6">InMail &amp;</text><text x="16" y="117" fill="#19233c" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="29" font-weight="730" letter-spacing="-.6">Sourcing Desk</text>
+<text x="311" y="33" fill="#466080" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="650" >01</text>
+</svg>

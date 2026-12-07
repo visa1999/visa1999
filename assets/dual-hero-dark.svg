@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="300" viewBox="0 0 1120 300" role="img"><title>Signal Studio: Build. Automate. Analyze.</title>
+<defs>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.45" fill="#253457"/></pattern>
+ <linearGradient id="signal"><stop stop-color="#c8aaff"/><stop offset="1" stop-color="#73eed8"/></linearGradient>
+ <linearGradient id="wash"><stop stop-color="#2b214c"/><stop offset="1" stop-color="#133537"/></linearGradient>
+ <clipPath id="clip"><rect x="1" y="1" width="1118" height="298" rx="26"/></clipPath>
+</defs>
+<rect x="1" y="1" width="1118" height="298" rx="26" fill="#10162b" stroke="#3a496a" stroke-width="2"/>
+<g clip-path="url(#clip)">
+<rect x="582" y="0" width="538" height="300" fill="url(#grid)"/>
+<path d="M650 216 738 176 808 197 880 127 954 147 1045 70V251H650Z" fill="url(#wash)" opacity=".67"/>
+<path d="M650 216 738 176 808 197 880 127 954 147 1045 70" stroke="url(#signal)" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<circle cx="650" cy="216" r="6" fill="#171f37" stroke="#c8aaff" stroke-width="3"/><circle cx="738" cy="176" r="6" fill="#171f37" stroke="#c8aaff" stroke-width="3"/><circle cx="808" cy="197" r="6" fill="#171f37" stroke="#c8aaff" stroke-width="3"/><circle cx="880" cy="127" r="6" fill="#171f37" stroke="#73eed8" stroke-width="3"/><circle cx="954" cy="147" r="6" fill="#171f37" stroke="#73eed8" stroke-width="3"/><circle cx="1045" cy="70" r="10" fill="#171f37" stroke="#73eed8" stroke-width="3"/>
+<circle cx="1045" cy="70" r="21" fill="none" stroke="#73eed8" opacity=".4" stroke-width="2"/>
+<path d="M626 249H1068" stroke="#3a496a" stroke-dasharray="3 7" />
+<rect x="43" y="39" width="151" height="34" rx="17" fill="#2b214c"/>
+<text x="58" y="61" fill="#c8aaff" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="700" letter-spacing="1.65">SIGNAL STUDIO</text>
+<text x="43" y="137" fill="#f1f5ff" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="58" font-weight="750" letter-spacing="-2">Build. Automate.</text>
+<text x="43" y="205" fill="#73eed8" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="66" font-weight="750" letter-spacing="-2.5">Analyze.</text>
+<text x="47" y="252" fill="#aabbd5" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="23" font-weight="400" >Practical tools for real workflows</text>
+</g></svg>
