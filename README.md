@@ -23,7 +23,7 @@ I build practical tools that automate manual work and make data easier to use. M
 | Project | Category | What it does | Stack |
 | :--- | :--- | :--- | :--- |
 | **[InMail & Sourcing Desk](https://github.com/visa1999/inmail-sourcing-desk)** | `AI & Automation` | Drafts outreach and turns job descriptions into sourcing strategies and Boolean searches. | Claude Artifact |
-| **[Teleprompt](https://github.com/visa1999/teleprompt)** | `Creator Tools` | Writes and scrolls scripts for rehearsals, presentations, and recordings. [Live demo](https://visa1999.github.io/teleprompt/) | HTML · JavaScript |
+| **[Teleprompt](https://github.com/visa1999/teleprompt)** | `Creator Tools` | Writes and scrolls scripts for rehearsals, presentations, and recordings. [Live demo](https://visa1999.github.io/teleprompt/?demo=1) | HTML · JavaScript |
 | **[Advanced To-Do App](https://github.com/visa1999/web_project)** | `Productivity` | Organizes and tracks tasks in the browser. | HTML · CSS · JavaScript |
 
 ## Areas of focus
