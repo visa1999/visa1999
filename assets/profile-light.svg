@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="248" viewBox="0 0 1120 248">
+  <defs>
+    <linearGradient id="panel" x2="1" y2="1"><stop stop-color="#F8FAFE"/><stop offset="1" stop-color="#EEF3FA"/></linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0v28" fill="none" stroke="#D7E2F0" stroke-width="1"/></pattern>
+    <clipPath id="card"><rect x="1" y="1" width="1118" height="246" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1120" height="248" fill="url(#panel)"/>
+    <path d="M640 0h480v248H640z" fill="url(#grid)"/>
+    <path d="M640 1v246" stroke="#D7E2F0"/>
+    <path d="M680 187h386M680 133h386M680 79h386" stroke="#D7E2F0" stroke-width="1.5"/>
+    <path d="M680 176l58-24 57 13 54-45 50 12 58-54 56 17 53-47" fill="none" stroke="#087F82" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M680 196l58-14 57 5 54-23 50 10 58-39 56 6 53-25" fill="none" stroke="#2E5DC7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#F8FAFE" stroke="#087F82" stroke-width="3.5"><circle cx="738" cy="152" r="5.5"/><circle cx="849" cy="120" r="5.5"/><circle cx="957" cy="78" r="5.5"/><circle cx="1066" cy="48" r="6"/></g>
+    <rect x="52" y="56" width="24" height="4" rx="2" fill="#087F82"/>
+    <text x="88" y="63" fill="#45627C" font-family="monospace" font-size="16" letter-spacing="3">BUILDER PORTFOLIO</text>
+    <text x="49" y="129" fill="#10253F" font-family="system-ui, sans-serif" font-size="52" font-weight="700">Visar Abdullahu</text>
+    <text x="52" y="180" fill="#45627C" font-family="system-ui, sans-serif" font-size="24">AI applications · Automation · Data science</text>
+  </g>
+  <rect x="1" y="1" width="1118" height="246" rx="24" fill="none" stroke="#D7E2F0" stroke-width="2"/>
+</svg>
