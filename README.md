@@ -28,7 +28,7 @@ I build practical tools that automate manual work and make data easier to use. M
 
 ## Talent Lens
 
-**[Open the interactive demo](https://visa1999.github.io/talent-lens-demo/)** · Explore work themes and evidence across three fictional profiles. This preview contains no original application code.
+**[Open the interactive demo](https://visa1999.github.io/talent-lens-demo/)** · Explore five engineering work archetypes, compare them side by side, and see fictional examples of the evidence behind each one. This preview contains no original application code.
 
 **Source-code and licensing inquiries:** [Contact Visar on LinkedIn](https://www.linkedin.com/in/visarabdullahu/).
 
