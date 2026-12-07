@@ -1,8 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/profile-light.svg">
-  <img alt="Visar Abdullahu’s builder portfolio" src="assets/profile-light.svg" width="1120">
-</picture>
+<img width="1200" alt="Build. Automate. Analyze. A data signal illustrated as an orbit." src="assets/signal-studio.svg">
 
 # Visar Abdullahu
 
@@ -12,17 +8,17 @@ I build practical tools that automate manual work and make data easier to use. M
 
 ## Selected projects
 
-### [InMail & Sourcing Desk](https://github.com/visa1999/inmail-sourcing-desk)
-A recruiting workspace for drafting outreach and turning job descriptions into sourcing strategies and Boolean searches.  
-`Claude Artifact` · `Outreach` · `Workflow automation`
+<p align="center">
+  <a href="https://github.com/visa1999/inmail-sourcing-desk"><img width="31%" alt="Explore InMail &amp; Sourcing Desk" src="assets/project-inmail.svg"></a>
+  <a href="https://github.com/visa1999/teleprompt"><img width="31%" alt="Explore Teleprompt" src="assets/project-teleprompt.svg"></a>
+  <a href="https://github.com/visa1999/web_project"><img width="31%" alt="Explore Advanced To-Do App" src="assets/project-todo.svg"></a>
+</p>
 
-### [Teleprompt](https://github.com/visa1999/teleprompt)
-A browser teleprompter for rehearsals, presentations, and recordings. Write your script and scroll through it at your own pace.  
-`HTML` · `JavaScript` · `Browser app`
+**[InMail & Sourcing Desk](https://github.com/visa1999/inmail-sourcing-desk)** · Draft outreach and turn job descriptions into sourcing strategies and Boolean searches. Built as a Claude Artifact.
 
-### [Advanced To-Do App](https://github.com/visa1999/web_project)
-A lightweight browser app for organizing and tracking tasks.  
-`HTML` · `CSS` · `JavaScript`
+**[Teleprompt](https://github.com/visa1999/teleprompt)** · Write and scroll scripts for rehearsals, presentations, and recordings in your browser.
+
+**[Advanced To-Do App](https://github.com/visa1999/web_project)** · Organize and track tasks in a lightweight HTML, CSS, and JavaScript app.
 
 ## Areas of focus
 
