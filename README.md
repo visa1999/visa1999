@@ -1,16 +1,29 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile-light.svg">
+  <img alt="Visar Abdullahu’s builder portfolio" src="assets/profile-light.svg" width="1120">
+</picture>
+
 # Visar Abdullahu
 
 **AI Application Builder | Workflow Automation | Data Science**
 
-I build practical tools that automate manual work and make data easier to use. My background includes SQL Server, database administration, and reporting. I’m interested in projects that combine AI, analytics, and business workflows.
+I build practical tools that automate manual work and make data easier to use. My background includes SQL Server, database administration, and reporting.
 
 ## Selected projects
 
-- [InMail & Sourcing Desk](https://github.com/visa1999/inmail-sourcing-desk): A recruiting workspace for AI-assisted outreach drafts, role analysis, and Boolean search, built as a Claude Artifact.
+### [InMail & Sourcing Desk](https://github.com/visa1999/inmail-sourcing-desk)
+A recruiting workspace for drafting outreach and turning job descriptions into sourcing strategies and Boolean searches.  
+`Claude Artifact` · `Outreach` · `Workflow automation`
 
-- [Teleprompt](https://github.com/visa1999/teleprompt): A browser teleprompter for rehearsals, presentations, and recording, built as a Claude Artifact and packaged as a standalone HTML app.
-- [Advanced To-Do App](https://github.com/visa1999/web_project): A browser-based task manager built with HTML, CSS, and JavaScript.
+### [Teleprompt](https://github.com/visa1999/teleprompt)
+A browser teleprompter for rehearsals, presentations, and recordings. Write your script and scroll through it at your own pace.  
+`HTML` · `JavaScript` · `Browser app`
+
+### [Advanced To-Do App](https://github.com/visa1999/web_project)
+A lightweight browser app for organizing and tracking tasks.  
+`HTML` · `CSS` · `JavaScript`
 
 ## Areas of focus
 
-Python, SQL, data quality, and reporting.
+`Python` · `SQL` · `Data quality` · `Reporting`
